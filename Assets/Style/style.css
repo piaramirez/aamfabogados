@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+:root{
+    --titulos:  "Roboto", sans-serif;
+    --fondoprimario: #B0B8B4;
+    --primario: #273236 ;
+    --secundarios: #E3E6E1;
+    --hoverAlert: #3A4A53;
+}
+h1, h2, h3, h4,p{
+    font-family: var(--titulos);
+}
+label{
+    color: var(--primario);
+}
+.proximamentecontenedor {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    justify-content: center;
+}
+.proximamentecontenedor::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, .8);
+    z-index: 1;
+}
+
+.fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+.contenido {
+    width: 100%;
+    margin: 0 auto;
+    align-self: center;
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2rem;
+}
+.proxform{
+    width: 40%;
+    margin: 0 auto;
+    background-color: var(--fondoprimario);
+    color: var(--primario);
+}
+@media (max-width: 480px) {
+  .proxform{
+    width: 80%;
+  }
+}
+.tituloprox{
+padding: 5px;
+border-bottom: 1px solid var(--primario);
+}
+.tituloprox h1{
+    font-size: 50px;
+    letter-spacing: 8px;
+}
+.tituloprox h2{
+    font-size: 25px
+}
+.bodyprox{
+    width: 80%;
+    margin: 5px auto;
+    padding: 5px;
+    font-size: 14px;
+    color: var(--primario);
+    border-bottom: 1px solid var(--primario );
+}
+.bodyprox p{
+    padding: 5px 0;
+}
+.bodyprox form{
+    margin: 10px 0;
+    background-color: #EAEAEA;
+    display: flex;
+    flex-direction: column;
+}
+.proxLabIn{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.proxLabIn label{
+    width: 50%;
+    font-size: 13px;
+    font-family: var(--titulos);
+    margin: 10px 0;
+}
+.proxLabIn input{
+    height: 20px;
+    width: 50%;
+    border-radius: 5px;
+    font-family: var(--titulos);
+    color: var(--primario);
+    border: 1px solid var(--fondoprimario);
+}
+.proxLabIn textarea{
+    width: 50%;
+    height: 50px;
+    resize: none;
+}
+.enviarProx{
+    background-color: var(--primario);
+    font-size: 20px;
+    font-family: var(--titulos);
+    width: 100px;
+    color: #EAEAEA;
+    font-weight: bold;
+    height: 25px;
+    border-radius: 10px;
+    margin: 10px auto;
+    cursor: pointer;
+}
+
+.img-Fondo {
+    width: 100%;
+    height: 700px;
+    position: relative;
+    overflow: hidden;
+}
+
+.img-Fondo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.img-Fondo::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1;
+}
+.tituloimg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    text-align: center;
+    z-index: 2;
+}
+.tituloimg h1{
+    letter-spacing: 1rem;
+    color: var(--fondoprimario);
+}
+.tituloimg h2{
+    color: var(--fondoprimario);
+}
+.tituloimg {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+    animation: fadeUp 1.5s ease-out forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    color: var(--fondoprimario);
+    background-color: transparent;
+    border-bottom: 2px solid var(--fondoprimario);
+}
+
+.scrolled{
+    background-color: var(--primario);
+}
+.logoMenu a{
+    text-decoration: none;
+    color: var(--fondoprimario);
+    padding: 2px 0;
+}
+.itemmenu{
+    padding: 15px 20px;
+    text-decoration: none;
+    color: var(--fondoprimario); 
+}
+.itemmenu:hover{
+    background-color: #3A4A53;
+}
+.logoMenu{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.logoh1{
+    font-weight: bold;
+    font-size: 22px;
+}
+.logosub{
+    font-weight: normal;
+    font-size: 17px;
+}
+.listamenunorm{
+    width: 90%;
+    display: flex;
+    justify-content: end;
+}
+.listamenunorm ul{
+    width: 100%;
+    align-self: center;
+    display: flex;
+    justify-content: end;
+    list-style: none;
+}
+
+.servicios{
+    width: 100%;
+    height: auto;
+    margin:0 auto;
+    background-color: var(--fondoprimario);
+    
+}
+.sobreServicios{
+    width: 85%;
+    margin: 0 auto;
+    background-color: #3A4A53;
+}
+.sobreServicios h2{
+    color: var(--fondoprimario);
+    padding: 10px;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+.sobreServicios p{
+margin: 10px;
+padding: 10px;
+color: var(--fondoprimario);
+}
+.cardsIndex{
+    width: 85%;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.cardind{
+    width: 350px;
+    height: 460px;
+    border-radius: 10px;
+    background-color: #3A4A53;
+    margin-bottom: 15px;
+}
+.cardheaderindex{
+    width: 100%;
+
+}
+.cardheaderindex img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.cardbodyindex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 170px;
+    padding: 10px;
+}
+.cardbodyindex h3{
+    color: var(--fondoprimario);
+    margin-bottom: 5px;
+    text-align: justify;
+}
+.cardbodyindex p{
+    color: var(--fondoprimario);
+    font-size: 14px;
+    text-align: justify;
+}
+.cardfooterindex{
+    border-top: 1px solid var(--fondoprimario);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.botonInfoIndex{
+    margin-top: 6px;
+    padding: 12px;
+    border-radius: 10px;
+    text-transform: uppercase;
+    font-size: 15px;
+    text-decoration: none;
+    background-color: var(--primario);
+    color: var(--fondoprimario);
+}
+.botonInfoIndex:hover{
+ background-color: var(--fondoprimario);
+ color: var(--primario);
+ border: 1px solid var(--primario);
+}
+.infoIndex{
+    width: 100%;
+    background-color: var(--hoverAlert);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    height: 200px;
+}
+.secunoinfo{
+    width: 60%;
+}
+.secunoinfo h2{
+    text-transform: uppercase;
+    color: var(--fondoprimario);
+    text-align: center;
+    padding: 10px 0;
+}
+.secunoinfo p{
+    text-align: justify;
+    padding: 10px;
+    font-size: 15px;
+    color: var(--fondoprimario);
+}
+.secdosinfo {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footerIndex{
+    width: 100%;
+    background-color: var(--primario);
+    display: flex;
+    flex-direction: row;
+}
+.columsFooter{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.columsFooter h4{
+    font-size: 24px;
+    color: var(--fondoprimario);
+    margin: 15px 0;
+}
+.listFooter{
+    padding: 15px 0;
+}
+.listFooter ul{
+list-style: none;
+}
+.itemListFooter{
+    text-decoration: none;
+    color: var(--fondoprimario);
+    padding: 5px 0;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+.itemListFooter:hover{
+    color: var(--hoverAlert);
+}

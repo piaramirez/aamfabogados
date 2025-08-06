@@ -1,0 +1,29 @@
+Maquiños, espero andes muy bien.
+Te explico cómo está la estructura mvc, para empezar ¿Qué es MVC?
+
+* MVC es un patrón de arquitectura de software que divide una aplicación en tres componentes principales: el Modelo, la Vista y el Controlador. Esto se hace para separar responsabilidades, mantener el código organizado y facilitar su mantenimiento.
+
+* Modelo (Model) es la parte encargada de la lógica del negocio y el acceso a los datos. Aquí se conecta con la base de datos, se hacen consultas, se guardan registros, se actualizan o se eliminan. Es decir, el modelo representa los datos y todo lo relacionado con ellos. 
+
+* La Vista (View) es la encargada de mostrar la información al usuario. No tiene lógica de negocio ni se conecta a la base de datos. Solo muestra datos en HTML, CSS (y a veces algo de PHP para imprimir variables)
+
+* El Controlador (Controller) actúa como un intermediario entre la Vista y el Modelo. Recibe las acciones del usuario (como enviar un formulario), valida los datos, decide qué modelo usar, le pide información y luego elige qué vista mostrar. 
+
+Bien, ahora que te expliqué un poco del patrón MVC pasaremos a explicar más a fondo.
+
+/*********************************************/
+
+Para empezar, siempre que trabajas un mvc, o en general siempre que quieras que nadie acceda a tus recursos, crearemos un .htaccess
+
+Pero te estarás preguntando ¿qué es?
+Es un archivo de configuración que usan los servidores web Apache para cambiar el comportamiento de un sitio sin tocar el archivo principal de configuración del servidor. Te permite cosas como:
+Redirecciones (como enviar /blog a index.php?url=blog)
+Reescritura de URLs (para URLs más limpias)
+Seguridad (bloquear acceso a carpetas, IPs, etc.)
+Configurar errores personalizados (como 404)
+Cambiar reglas por carpeta (porque .htaccess se aplica a la carpeta donde está y sus subcarpetas)
+
+En la carpeta encontraras el .htaccess, en el biene una explicación, entrá primero en él y después vuelves
+
+Ahora que ya entendiste un poco de htaccess, vamos a ver como funciona todo
+Ve a index y regresas
