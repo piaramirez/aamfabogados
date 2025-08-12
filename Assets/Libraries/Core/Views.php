@@ -7,31 +7,24 @@ class Views{
      * $data: opcional, puede usarse para pasar información a la vista.
      */
     public function getView($controller, $view, $data=""){
+        echo $controller;
         $controller = get_class($controller);
         /**
          * Usa get_class() para obtener el nombre de la clase del controlador, por ejemplo "Usuarios" si estás usando un controlador Usuarios.
          */
        //var_dump($controller ."w");
-        if($controller == "home"){
+        if($controller == "Home"){
             $view = "view/".$view.".php";
             //echo "esta es la vista:".$view." </br>";
-        }else if($controller == "Perfil"){
-            $view = "Views/".$view.".php";
-        }else if($controller == "Usuarios"){
+        }else if($controller == "Contactos"){
             $view = "view/".$view.".php";
-           // echo "esta es la vista:".$view." </br>";
-        }else if($controller == "Login"){
+            //echo $view;
+        }else if($controller == "Quienes_Somos"){
             $view = "view/".$view.".php";
-           
-        }else if($controller == 'Inicio'){
+            //echo $view;
+        }else if($controller == "Servicios"){
             $view = "view/".$view.".php";
-            //echo "esta es la vista:".$view." </br>";
-        }else if($controller == 'ToDo'){
-            $view = "view/".$view.".php";
-        }else if($controller == 'Habitos'){
-            $view = "view/".$view.".php";
-        }else if($controller == 'Finanzas'){
-            $view = "view/".$view.".php";
+            //echo $view;
         }else{
             $view = "view/".$controller."/".$view.".php";
         }

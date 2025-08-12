@@ -1,5 +1,5 @@
 <?php
-class home extends Controllers{
+class Home extends Controllers{
     protected $view;
     public function __construct() {
         parent::__construct();
@@ -10,6 +10,6 @@ class home extends Controllers{
         $data['page_title'] = "Pagina principal";
         $data['page_name'] = "home";
         $data['page_functions_js'] = "functions_home.js";
-        $this->view->getView($this, "home", $data);
+        $this->view->getView($this, "Home", $data);
     }
 }

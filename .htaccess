@@ -3,14 +3,14 @@ Options -Indexes
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
-    RewriteBase /aamf/
+    RewriteBase /aamfabogados/
 
     # Bloquea acceso directo a /Assets (opcional)
     #RewriteRule ^Assets/ - [F,L]
 
     # Si la URL termina en slash y no es directorio, quita el slash
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteRule ^(.*)/$ /aamf/$1 [L,R=301]
+    RewriteRule ^(.*)/$ /aamfabogados/$1 [L,R=301]
 
     # Si no es archivo ni directorio, redirige a index.php con parámetro url
     RewriteCond %{REQUEST_FILENAME} !-f

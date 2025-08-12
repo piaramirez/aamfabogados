@@ -11,6 +11,6 @@
             require_once("Assets/Libraries/Core/".$class.".php");
 
         }else{
-           // echo"nada, w en autoload";
+           echo"nada, w en autoload";
         }
     });

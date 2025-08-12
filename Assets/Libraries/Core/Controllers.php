@@ -11,7 +11,7 @@ class Controllers{
     protected $view;
     protected $model;
     public function __construct(){
-       // echo   " <br >Hola desde Controllers <br>";
+       //echo   " <br >Hola desde Controllers <br>";
         $this->view = new Views();
         $this->loadModel();
         /**
@@ -25,7 +25,7 @@ class Controllers{
          * Aquí se genera dinámicamente el nombre del modelo asociado.
          */
         $model = get_class($this)."Model";
-        $routClass = "Models/".$model.".php";
+        $routClass = "models/".$model.".php";
         /**
          * Genera la ruta hacia el archivo donde se espera que esté definido el modelo.
          */

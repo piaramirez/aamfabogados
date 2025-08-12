@@ -10,7 +10,7 @@ require_once("helpers/helpers.php");
     /**
      * Creamos la función para recibir los parámetros de la URL
     */
-    $url = !empty($_GET['url']) ? $_GET['url'] : 'home/home';
+    $url = !empty($_GET['url']) ? $_GET['url'] : 'Home/Home';
     /**
      * $url obtiene lo que viene de la url, hay una condición ternaria, velo asi
      * Si existe y no está vacía la variable $_GET['url'], usa ese valor; si no, usa 'home/home' como valor por defecto
@@ -38,12 +38,14 @@ require_once("helpers/helpers.php");
         $parametros = array_slice($arrUrl, 2);
     }
     $parametros = implode(',', $parametros);
-    /* Si tienes dudas puedes descomentarlo para que te imprima los valores. Haz pruebas, no desanimes, perro!
-        echo "Controlador: $controller<br>";
-        echo "Método: $metodo<br>";
-        echo "Sub-método: $submetodo<br>";
-        echo "Parámetros: $parametros<br>";
-    */
+    // Si tienes dudas puedes descomentarlo para que te imprima los valores. Haz pruebas, no desanimes, perro!
+        
+    //echo "Controlador: $controller<br>";
+    //echo "Método: $metodo<br>";
+    //echo "Sub-método: $submetodo<br>";
+    //echo "Parámetros: $parametros<br>";
+    //echo $class;
+    
     require_once("Assets/Libraries/Core/Autoload.php");
     require_once("Assets/Libraries/Core/Load.php");
 
